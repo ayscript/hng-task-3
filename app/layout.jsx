@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "Ayscript AI",
-  description: "Ayscript AI is a simple AI chatbot that can translate and summarize text.",
+  description: "Ayscript AI is a simple AI chatbot that can help with football questions you have.",
 };
 
 export default function RootLayout({ children }) {
